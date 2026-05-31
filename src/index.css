@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --tc-cream: #f7f3ed;
+  --tc-linen: #ede8e0;
+  --tc-terracotta: #8b3a1e;
+  --tc-amber: #c4873b;
+  --tc-espresso: #2c1a0e;
+  --tc-olive: #4a6741;
+  --tc-stone: #9c8a76;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--tc-espresso);
+  color: var(--tc-cream);
+  font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out forwards;
+}
